@@ -44,7 +44,6 @@ Avec l’abonnement premium, vous bénéficiez de :
     
     Vous pouvez enregistrer les paiements de vos clients
     Suivez vos revenus et dépenses en un coup d’œil
-    Exportez un récapitulatif de vos gains mensuels
 
 🔔 Est-il possible de recevoir des notifications ?
     Oui, vous recevrez des notifications pour :
