@@ -95,6 +95,7 @@ Ouvrir un ticket sur notre GitHub Support :
     Cliquez sur Modifier mon mot de passe
 
 🗑️ Comment supprimer mon compte ?
+    
     Si vous souhaitez supprimer définitivement votre compte, contactez-nous à easycoachpro@gmail.com en précisant votre identifiant.
 
 📩 Besoin d’aide supplémentaire ?
