@@ -70,27 +70,35 @@ Avec l’abonnement premium, vous bénéficiez de :
     Vérifiez votre connexion Internet
 
 Si le problème persiste, contactez-nous à easycoachpro@gmail.com ou ouvrez un ticket sur notre page de support :
+
 🛠️ [Signaler un problème](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
 
 🔄 Comment signaler un bug ou une suggestion d'amélioration ?
-Vous pouvez :
 
-Envoyer un email à easycoachpro@gmail.com
-Ouvrir un ticket sur notre GitHub Support :
-👉 [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
+    Vous pouvez :
+    
+    Envoyer un email à easycoachpro@gmail.com
+
+    Ouvrir un ticket sur notre GitHub Support :
+    👉 [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
+
 🔐 Sécurité et Confidentialité
+
 🛡️ Mes données sont-elles sécurisées ?
-Oui, nous utilisons des protocoles de chiffrement pour protéger vos informations personnelles et financières.
+    
+    Oui, nous utilisons des protocoles de chiffrement pour protéger vos informations personnelles et financières.
 
 🔑 Comment modifier mon mot de passe ?
-Allez dans Paramètres > Sécurité
-Cliquez sur Modifier mon mot de passe
+
+    Allez dans Paramètres > Sécurité
+    Cliquez sur Modifier mon mot de passe
 
 🗑️ Comment supprimer mon compte ?
-Si vous souhaitez supprimer définitivement votre compte, contactez-nous à easycoachpro@gmail.com en précisant votre identifiant.
+    Si vous souhaitez supprimer définitivement votre compte, contactez-nous à easycoachpro@gmail.com en précisant votre identifiant.
 
 📩 Besoin d’aide supplémentaire ?
-Si vous n’avez pas trouvé la réponse à votre question, contactez-nous :
-📧 Email support : easycoachpro@gmail.com
-📌 FAQ : [Voir la FAQ complète](https://github.com/EasyCoachPro/EasyCoachPro/wiki)
-🛠️ Signaler un problème : [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
+
+    Si vous n’avez pas trouvé la réponse à votre question, contactez-nous :
+    📧 Email support : easycoachpro@gmail.com
+    📌 FAQ : [Voir la FAQ complète](https://github.com/EasyCoachPro/EasyCoachPro/wiki)
+    🛠️ Signaler un problème : [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
