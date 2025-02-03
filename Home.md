@@ -6,7 +6,8 @@ Si vous avez une question ou un problème, consultez cette FAQ ou contactez-nous
 ❓ Général
 
 💡 Qu'est-ce qu'EasyCoachPro ?
-EasyCoachPro est une application mobile disponible sur Android et iOS, conçue pour aider les coachs sportifs à gérer leur activité de manière efficace.
+
+    EasyCoachPro est une application mobile disponible sur Android et iOS, conçue pour aider les coachs sportifs à gérer leur activité de manière efficace.
 
 📲 Comment télécharger l'application ?
 Vous pouvez télécharger EasyCoachPro sur :
@@ -16,7 +17,7 @@ Vous pouvez télécharger EasyCoachPro sur :
 
 💰 L’application est-elle gratuite ?
 
-Oui, EasyCoachPro est gratuite à l'installation. Cependant, certaines fonctionnalités avancées nécessitent un abonnement premium pour un accès illimité.
+    Oui, EasyCoachPro est gratuite à l'installation. Cependant, certaines fonctionnalités avancées nécessitent un abonnement premium pour un accès illimité.
 
 🏆 Quels sont les avantages de l’abonnement premium ?
 
@@ -34,11 +35,13 @@ Avec l’abonnement premium, vous bénéficiez de :
     Recevez des rappels pour ne manquer aucun rendez-vous
 
 👥 Comment ajouter un client ?
+    
     Ouvrez l’onglet "Clients"
     Cliquez sur "Ajouter un client"
     Remplissez les informations et enregistrez
 
 💰 Comment fonctionne la gestion du portefeuille ?
+    
     Vous pouvez enregistrer les paiements de vos clients
     Suivez vos revenus et dépenses en un coup d’œil
     Exportez un récapitulatif de vos gains mensuels
@@ -75,11 +78,10 @@ Si le problème persiste, contactez-nous à easycoachpro@gmail.com ou ouvrez un 
 
 🔄 Comment signaler un bug ou une suggestion d'amélioration ?
 
-    Vous pouvez :
-    
-    Envoyer un email à easycoachpro@gmail.com
+Vous pouvez :
+Envoyer un email à easycoachpro@gmail.com
 
-    Ouvrir un ticket sur notre GitHub Support :
+Ouvrir un ticket sur notre GitHub Support :
     👉 [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
 
 🔐 Sécurité et Confidentialité
@@ -98,7 +100,9 @@ Si le problème persiste, contactez-nous à easycoachpro@gmail.com ou ouvrez un 
 
 📩 Besoin d’aide supplémentaire ?
 
-    Si vous n’avez pas trouvé la réponse à votre question, contactez-nous :
-    📧 Email support : easycoachpro@gmail.com
-    📌 FAQ : [Voir la FAQ complète](https://github.com/EasyCoachPro/EasyCoachPro/wiki)
-    🛠️ Signaler un problème : [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
+Si vous n’avez pas trouvé la réponse à votre question, contactez-nous 
+📧 Email support : easycoachpro@gmail.com
+
+📌 FAQ : [Voir la FAQ complète](https://github.com/EasyCoachPro/EasyCoachPro/wiki)
+
+🛠️ Signaler un problème : [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
