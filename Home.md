@@ -73,7 +73,7 @@ Avec l’abonnement premium, vous bénéficiez de :
 
 Si le problème persiste, contactez-nous à easycoachpro@gmail.com ou ouvrez un ticket sur notre page de support :
 
-🛠️ [Signaler un problème](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
+🛠️ [Signaler un problème](https://forms.gle/bur1FQ2uqPU1x7kq8)
 
 🔄 Comment signaler un bug ou une suggestion d'amélioration ?
 
@@ -81,7 +81,7 @@ Vous pouvez :
 Envoyer un email à easycoachpro@gmail.com
 
 Ouvrir un ticket sur notre GitHub Support :
-    👉 [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
+    👉 [Ouvrir un ticket](https://forms.gle/bur1FQ2uqPU1x7kq8)
 
 🔐 Sécurité et Confidentialité
 
@@ -100,8 +100,9 @@ Ouvrir un ticket sur notre GitHub Support :
 📩 Besoin d’aide supplémentaire ?
 
 Si vous n’avez pas trouvé la réponse à votre question, contactez-nous 
+
 📧 Email support : easycoachpro@gmail.com
 
 📌 FAQ : [Voir la FAQ complète](https://github.com/EasyCoachPro/EasyCoachPro/wiki)
 
-🛠️ Signaler un problème : [Ouvrir un ticket](https://github.com/EasyCoachPro/EasyCoachPro/issues/new?template=Blank+issue)
+🛠️ Signaler un problème : [Ouvrir un ticket](https://forms.gle/bur1FQ2uqPU1x7kq8)
